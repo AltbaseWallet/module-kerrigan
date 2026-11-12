@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "abiVersion": 1,
+  "id": "kerrigan",
+  "name": "Kerrigan",
+  "ticker": "KER",
+  "version": "0.1.9",
+  "kind": "utxo",
+  "networkId": "kerrigan-mainnet",
+  "decimals": 8,
+  "capabilities": [],
+  "runtime": {
+    "type": "legacy"
+  },
+  "nativeRoute": "kerrigan-wallet",
+  "coin": {
+    "id": "kerrigan",
+    "name": "Kerrigan",
+    "ticker": "KER",
+    "networkId": "kerrigan-mainnet",
+    "supportsMemo": false,
+    "satsPerCoin": 100000000,
+    "utxoReadProfile": "address-index",
+    "cryptoParams": {
+      "p2pkhPrefix": 45,
+      "p2shPrefix": 16,
+      "wifPrefix": 204,
+      "derivationPath": "m/44'/16008'/0'/0/0",
+      "txVersion": 2
+    }
+  },
+  "icon": "icon.png"
+}
